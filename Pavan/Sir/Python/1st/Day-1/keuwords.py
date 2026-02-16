@@ -1,0 +1,9 @@
+# Keywords
+# import keyword
+# print(keyword.kwlist)
+
+x=1
+y=2
+print(x,y)
+x,y=y,x
+print(x,y)
